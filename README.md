@@ -73,6 +73,7 @@ Stage 2 indicates that the committee expects these features to be developed and 
 | [Error code property][error-code]                                              | James Snell                                           | James Snell                                                                       | Jordan Harband<br />Richard Gibson         | <sub>&nbsp;-[2026&#8209;07][error-code-notes-2026-07-2]<br />&nbsp;-[2026&#8209;07][error-code-notes-2026-07]<br />&nbsp;-[2026&#8209;03][error-code-notes-2026-03]</sub> |
 | [Bigint from exponential][bigint-exp]                                          | Richard Gibson                                        | Richard Gibson                                                                    | Michael Ficarra<br />Ruben Bridgewater     | <sub>&nbsp;-2026&#8209;09<br />&nbsp;-[2026&#8209;07][bigint-exp-notes-2026-07-22]<br />&nbsp;-[2026&#8209;07][bigint-exp-notes-2026-07-20]</sub> |
 | [`Composites`][composite]                                                      | Ashley Claymore                                       | Ashley Claymore                                                                   | Jordan Harband<br />Michael Ficarra<br />Ross Kirsling | <sub>&nbsp;-2026&#8209;09<br />&nbsp;-[2026&#8209;07][composite-notes-2026-07]<br />&nbsp;-[2025&#8209;11][composite-notes-2025-11]<br />&nbsp;-[2025&#8209;11][composite-notes-2025-11-20]<br />&nbsp;-[2025&#8209;04][composite-notes]</sub> |
+| [Bitwise Counting][bitwise-counting]                                           | Richard Gibson<br />J.S. Choi                         | Richard Gibson<br />J.S Choi                                                      | Waldemar Horwat<br />Jordan Harband        | <sub>&nbsp;-2026&#8209;12</sub> |
 
 The test262 feature flag links to a code search of tests using that feature flag, which may constitute complete or partial coverage.
 The :question: means there is no feature flag for tests yet.
@@ -416,3 +417,4 @@ Note that as part of the onboarding process your repository name may be normaliz
 [composite-notes-2025-11-20]: https://github.com/tc39/notes/blob/HEAD/meetings/2025-11/november-20.md#continuation-composites-comparator-choice
 [composite-notes-2026-07]: https://github.com/tc39/notes/blob/HEAD/meetings/2026-07/july-21.md#composites-update
 [thenables-tests]: https://github.com/tc39/test262/pull/5123
+[bitwise-counting]: https://github.com/tc39/proposal-popcount
