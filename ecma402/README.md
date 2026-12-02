@@ -45,6 +45,7 @@ This list contains only stage 1 proposals and higher that have not yet been with
 | [Default Behaviours for some Intl APIs][intl-defaults]       | Eemeli Aro           | Eemeli Aro             | <sub>&nbsp;-[2026&#8209;05][intl-defaults-notes-2026-05]</sub> |
 | [Intl Energy Units][intl-energy-units]                       | Johan Røed           | Nicolò Ribaudo, Shane Carr | <sub>&nbsp;-[2026&#8209;03][intl-energy-units-notes-2026-03]<br />&nbsp;-[2025&#8209;11][intl-energy-units-notes-2025-11]</sub> |
 | [Intl.DateTimeFormat Alignment With Other Standards][intl-datetimeformat-alignment] | Eemeli Aro | Eemeli Aro | <sub>&nbsp;-[2026&#8209;07][intl-datetimeformat-alignment-notes-2026-07]</sub> |
+| [Intl Supported Time Zone Options][intl-tz-opts]             | Shane Carr           | Shane Carr             | <sub>&nbsp;-2026&#8209;12</sub> |
 
 ### Contributing new proposals
 
@@ -108,3 +109,4 @@ Note that as part of the onboarding process your repository name may be normaliz
 [intl-sequence-notes-2026-07]: https://github.com/tc39/notes/blob/HEAD/meetings/2026-07/july-22.md#duration-units-in-amount-and-intl-sequence-units
 [intl-datetimeformat-alignment-notes-2026-07]: https://github.com/tc39/notes/blob/HEAD/meetings/2026-07/july-22.md#intldatetimeformat-alignment-with-other-standards
 [trailing-zero-tests]: https://github.com/tc39/test262/search?l=JavaScript&q=Intl.NumberFormat-v3
+[intl-tz-opts]: https://github.com/tc39/proposal-intl-supported-time-zone-options
