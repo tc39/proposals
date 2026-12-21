@@ -423,6 +423,6 @@ See also the [active proposals](README.md), [stage 0 proposals](stage-0-proposal
 [declarations-in-conditionals-notes-2026-07]: https://github.com/tc39/notes/blob/HEAD/meetings/2026-07/july-21.md#declarations-in-conditionals-for-stage-2-or-27
 [decimal-notes-2026-07]: https://github.com/tc39/notes/blob/HEAD/meetings/2026-07/july-22.md#decimal-stage-1-update
 [map-get-delete-notes-2026-07-2]: https://github.com/tc39/notes/blob/HEAD/meetings/2026-07/july-20.md#map-take-for-stage-1-2-or-27
-[abort-controller]: https://github.com/bakkot/structured-concurrency-for-js
+[abort-controller]: https://github.com/tc39/proposal-cancellation
 [iterator-transfer]: https://github.com/tc39/proposal-iterator-transfer
 [trim-specific-chars]: https://github.com/tc39/proposal-trim-chars

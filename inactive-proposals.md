@@ -222,4 +222,4 @@ See also the [active proposals](README.md), [stage 1 proposals](stage-1-proposal
 [cancel-api-notes]: https://github.com/tc39/notes/blob/HEAD/meetings/2018-07/july-25.md#cancellation-update
 [cancel-api-notes-2017-07]: https://github.com/tc39/notes/blob/HEAD/meetings/2017-07/jul-25.md#9iva-cancellation
 [cancel-api-notes-2017-05]: https://github.com/tc39/notes/blob/HEAD/meetings/2017-05/may-25.md#15ivb-updates-on-cancellation-proposals
-[abort-controller]: https://github.com/bakkot/structured-concurrency-for-js
+[abort-controller]: https://github.com/tc39/proposal-cancellation
